@@ -1,6 +1,6 @@
 # lemon-paperplane-plugin-shell
 
-Lemon Paperplane 的「脚本与可执行文件」插件（插件 id `shell`），内置随 App 安装。
+LemonPaperplane 的「脚本与可执行文件」插件（插件 id `shell`），内置随 App 安装。
 
 把任意脚本、可执行文件或一段自定义命令作为运行配置，可以加入工作区的「启动」一键运行：
 
